@@ -369,7 +369,7 @@ impl<'a> FormService<'a> {
                     )
                     .col_expr(
                         entity::sys_menu::Column::Component,
-                        Expr::value("dynamic-form/render".to_string()),
+                        Expr::value("extensions/dynamic-form/render".to_string()),
                     )
                     .col_expr(entity::sys_menu::Column::Params, Expr::value(params.clone()))
                     .col_expr(
@@ -390,7 +390,7 @@ impl<'a> FormService<'a> {
                     r#type: Set("M".to_string()),
                     route_name: Set(Some(route_name)),
                     route_path: Set(Some(form.form_key.clone())),
-                    component: Set(Some("dynamic-form/render".to_string())),
+                    component: Set(Some("extensions/dynamic-form/render".to_string())),
                     params: Set(Some(params)),
                     visible: Set(Some(1)),
                     sort: Set(Some(1)),
